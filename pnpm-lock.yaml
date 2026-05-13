@@ -367,6 +367,58 @@ importers:
         specifier: 3.2.4
         version: 3.2.4(@types/debug@4.1.12)(@types/node@25.3.3)(jiti@1.21.7)(tsx@4.21.0)(yaml@2.6.0)
 
+  packages/react-query:
+    dependencies:
+      '@confect/core':
+        specifier: workspace:*
+        version: link:../core
+    devDependencies:
+      '@effect/vitest':
+        specifier: 0.27.0
+        version: 0.27.0(effect@3.19.19)(vitest@3.2.4(@types/debug@4.1.12)(@types/node@25.3.3)(jiti@1.21.7)(tsx@4.21.0)(yaml@2.6.0))
+      '@eslint/js':
+        specifier: 10.0.1
+        version: 10.0.1(eslint@10.0.2(jiti@1.21.7))
+      '@tanstack/react-query':
+        specifier: ^5.0.0
+        version: 5.100.10(react@19.2.4)
+      '@types/node':
+        specifier: 25.3.3
+        version: 25.3.3
+      '@types/react':
+        specifier: ^19.0.0
+        version: 19.2.14
+      convex:
+        specifier: 1.33.1
+        version: 1.33.1(react@19.2.4)
+      effect:
+        specifier: 3.19.19
+        version: 3.19.19
+      eslint:
+        specifier: 10.0.2
+        version: 10.0.2(jiti@1.21.7)
+      prettier:
+        specifier: 3.8.1
+        version: 3.8.1
+      react:
+        specifier: 19.2.4
+        version: 19.2.4
+      tsdown:
+        specifier: 0.20.3
+        version: 0.20.3(synckit@0.11.11)(typescript@5.9.3)
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+      typescript-eslint:
+        specifier: 8.56.1
+        version: 8.56.1(eslint@10.0.2(jiti@1.21.7))(typescript@5.9.3)
+      vite:
+        specifier: 7.3.1
+        version: 7.3.1(@types/node@25.3.3)(jiti@1.21.7)(tsx@4.21.0)(yaml@2.6.0)
+      vitest:
+        specifier: 3.2.4
+        version: 3.2.4(@types/debug@4.1.12)(@types/node@25.3.3)(jiti@1.21.7)(tsx@4.21.0)(yaml@2.6.0)
+
   packages/server:
     dependencies:
       '@confect/core':
@@ -2480,6 +2532,14 @@ packages:
   '@szmarczak/http-timer@5.0.1':
     resolution: {integrity: sha512-+PmQX0PiAYPMeVYe237LJAYvOMYW1j2rH5YROyS3b4CTVJum34HfRvKvAzozHAQG0TnHNdUfY9nCeUyRAs//cw==}
     engines: {node: '>=14.16'}
+
+  '@tanstack/query-core@5.100.10':
+    resolution: {integrity: sha512-8UR0yJR+GiQ40m3lPhUr0xbfAupe6GSQiksSBSa9SM2NjezFyxXCIA69/lz8cSoNKZLrw1/PktIyQBJcVeMi3w==}
+
+  '@tanstack/react-query@5.100.10':
+    resolution: {integrity: sha512-FLaZf2RCrA/Zgp4aiu5tG3TyasTRO7aZ99skxQpr3Hg/zXOhu6yq5FZCYQ/tRaJtM9ylnoK8tFK7PolXQadv6Q==}
+    peerDependencies:
+      react: 19.2.4
 
   '@tootallnate/quickjs-emscripten@0.23.0':
     resolution: {integrity: sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==}
@@ -8839,6 +8899,13 @@ snapshots:
   '@szmarczak/http-timer@5.0.1':
     dependencies:
       defer-to-connect: 2.0.1
+
+  '@tanstack/query-core@5.100.10': {}
+
+  '@tanstack/react-query@5.100.10(react@19.2.4)':
+    dependencies:
+      '@tanstack/query-core': 5.100.10
+      react: 19.2.4
 
   '@tootallnate/quickjs-emscripten@0.23.0': {}
 
